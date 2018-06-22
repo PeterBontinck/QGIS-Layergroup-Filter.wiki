@@ -11,3 +11,6 @@
 * Select the layer group. (all sub groups are also included)
 * Click "Clear Filters"
 ## How to use a value relation between layers.
+* discribe the value relation in the XML file. (see [example](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sampleXmlFilter.xml))
+* if a value matches multiple keys, different constraints will be set using an OR reletion.
+ 
