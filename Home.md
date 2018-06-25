@@ -2,8 +2,8 @@
 
 # Sample Project:
 Feel free to use **sample project** and data to play around. 
-* [link to **sample project** and data](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip)
-* [link to example **xml file** ](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sampleXmlFilter.xml)
+* [Link to **sample project** and data.](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip)
+* [Link to example **xml file** .](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sampleXmlFilter.xml)
 
 ![screenSnip](https://github.com/PeterBontinck/wiki-repo/blob/master/screenLGF.PNG)
 ## How to set a filter to a layer group in QGIS:
