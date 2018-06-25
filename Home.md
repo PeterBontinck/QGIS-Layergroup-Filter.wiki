@@ -2,7 +2,7 @@
 
 # Sample Project:
 Feel free to use **sample project** and data to play around. 
-* [Link to **sample project** and data.](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip)
+* [Link to **sample project** and data.](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip) (UNZIP before opening)
 * [Link to example **xml file** .](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sampleXmlFilter.xml)
 
 ![screenSnip](https://github.com/PeterBontinck/wiki-repo/blob/master/screenLGF.PNG)
