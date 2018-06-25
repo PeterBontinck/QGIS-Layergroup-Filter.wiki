@@ -1,6 +1,6 @@
 # Welcome to the QGIS-Layergroup-Filter wiki!
 
-Feel free to use sample project and data to play around. ([link](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip))
+Feel free to use **sample project** and data to play around. ([link](https://github.com/PeterBontinck/QGIS-Layergroup-Filter/blob/master/sample.zip))
 
 ![screenSnip](https://github.com/PeterBontinck/wiki-repo/blob/master/screenLGF.PNG)
 ## How to set a filter to a layer group in QGIS
